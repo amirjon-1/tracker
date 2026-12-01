@@ -1,3 +1,5 @@
+export const dynamic = 'force-dynamic'
+
 import { createClient } from '@/lib/supabase/server'
 import { GoalsPageClient } from './client'
 import { getWeekStart } from '@/lib/utils/date'
